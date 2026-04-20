@@ -1,0 +1,13 @@
+-- Phân tích 
+-- Để tạo ra một code ảo tên Xep_hang thì ta sử dụng case trong đó có when và else sao cho phù hợp với đề bài 
+-- Với biến total_orders thì cũng dùng case nếu nó = null thì gán cho nó là 0 
+
+-- Sửa code:
+-- select Ten_khach_hang,
+--        case
+--            when total_orders > 500 then 'Kim Cương'
+--            when total_orders between 100 and 500 then 'Vàng'
+--            when total_orders is null then 'Bạc'
+--            else 'Bạc'
+-- 		end as Xep_hang
+-- from users
